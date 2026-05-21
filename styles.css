@@ -1,0 +1,22 @@
+h2:hover{
+    color:chartreuse;
+    font-size: 30px;
+    cursor: pointer;
+}
+button:active{
+    background-color: orange;
+}
+img{
+    max-width: 100px;
+    border-radius: 20px;
+    position:absolute;
+    left: 50%;
+
+}
+.oculto {
+    display: none;
+}
+
+#alternar-color:checked + .boton-arroz + #titulo-hamburguesa {
+    color: greenyellow; /* Cambia a color naranja/rojizo */
+}
